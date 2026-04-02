@@ -1,0 +1,6 @@
+@Cardie_HostAddress = http://localhost:5234
+
+GET {{Cardie_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
