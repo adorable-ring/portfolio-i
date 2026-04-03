@@ -326,7 +326,6 @@ C:\Users\tonyl\Projects\cards\Cardie\Cardie.Tests\bin\Debug\net8.0\Microsoft.Asp
 C:\Users\tonyl\Projects\cards\Cardie\Cardie.Tests\bin\Debug\net8.0\Microsoft.VisualStudio.CodeCoverage.Shim.dll
 C:\Users\tonyl\Projects\cards\Cardie\Cardie.Tests\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
 C:\Users\tonyl\Projects\cards\Cardie\Cardie.Tests\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
-C:\Users\tonyl\Projects\cards\Cardie\Cardie.Tests\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.InMemory.dll
 C:\Users\tonyl\Projects\cards\Cardie\Cardie.Tests\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
 C:\Users\tonyl\Projects\cards\Cardie\Cardie.Tests\bin\Debug\net8.0\Microsoft.OpenApi.dll
 C:\Users\tonyl\Projects\cards\Cardie\Cardie.Tests\bin\Debug\net8.0\Microsoft.TestPlatform.CoreUtilities.dll
@@ -418,3 +417,14 @@ C:\Users\tonyl\Projects\cards\Cardie\Cardie.Tests\obj\Debug\net8.0\refint\Cardie
 C:\Users\tonyl\Projects\cards\Cardie\Cardie.Tests\obj\Debug\net8.0\Cardie.Tests.pdb
 C:\Users\tonyl\Projects\cards\Cardie\Cardie.Tests\obj\Debug\net8.0\Cardie.Tests.genruntimeconfig.cache
 C:\Users\tonyl\Projects\cards\Cardie\Cardie.Tests\obj\Debug\net8.0\ref\Cardie.Tests.dll
+C:\Users\tonyl\Projects\cards\Cardie\Cardie.Tests\obj\Debug\net8.0\Cardie.Tests.sourcelink.json
+C:\Users\tonyl\Projects\cards\Cardie\Cardie.Tests\bin\Debug\net8.0\Docker.DotNet.dll
+C:\Users\tonyl\Projects\cards\Cardie\Cardie.Tests\bin\Debug\net8.0\Docker.DotNet.X509.dll
+C:\Users\tonyl\Projects\cards\Cardie\Cardie.Tests\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\tonyl\Projects\cards\Cardie\Cardie.Tests\bin\Debug\net8.0\Npgsql.dll
+C:\Users\tonyl\Projects\cards\Cardie\Cardie.Tests\bin\Debug\net8.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\tonyl\Projects\cards\Cardie\Cardie.Tests\bin\Debug\net8.0\ICSharpCode.SharpZipLib.dll
+C:\Users\tonyl\Projects\cards\Cardie\Cardie.Tests\bin\Debug\net8.0\Renci.SshNet.dll
+C:\Users\tonyl\Projects\cards\Cardie\Cardie.Tests\bin\Debug\net8.0\SshNet.Security.Cryptography.dll
+C:\Users\tonyl\Projects\cards\Cardie\Cardie.Tests\bin\Debug\net8.0\Testcontainers.dll
+C:\Users\tonyl\Projects\cards\Cardie\Cardie.Tests\bin\Debug\net8.0\Testcontainers.PostgreSql.dll
