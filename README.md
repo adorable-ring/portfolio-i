@@ -134,9 +134,9 @@ Steps:
 
 ## Git Subtree
 
-This directory is a git subtree. To push and pull changes to/from its remote:
+This directory is a git subtree, tracked on its own `cardie` branch of the `origin` remote (portfolio-i). To push and pull changes to/from that branch:
 
 ```
-git subtree push --prefix=cardie cardie main
-git subtree pull --prefix=cardie cardie main
+git subtree push --prefix=cardie origin cardie
+git subtree pull --prefix=cardie origin cardie
 ```
