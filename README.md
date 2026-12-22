@@ -408,3 +408,12 @@ Your implementation is complete when:
 5. ✅ You can ask questions and get meaningful responses
 
 **Good luck building your RAG system! 🚀**
+
+## Git Subtree
+
+This directory is a git subtree. To push and pull changes to/from its remote:
+
+```
+git subtree push --prefix=waves waves main
+git subtree pull --prefix=waves waves main
+```
