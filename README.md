@@ -23,3 +23,12 @@
 ## What I noticed about the data and how I handled it
 
 * The source data had inconsistent formats. The normaliser handles these at ingest so the database holds consistently formatted records, supporting readability and any future analysis.
+
+## Git Subtree
+
+This directory is a git subtree. To push and pull changes to/from its remote:
+
+```
+git subtree push --prefix=romeo romeo main
+git subtree pull --prefix=romeo romeo main
+```
