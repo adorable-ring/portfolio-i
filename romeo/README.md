@@ -26,9 +26,9 @@
 
 ## Git Subtree
 
-This directory is a git subtree. To push and pull changes to/from its remote:
+This directory is a git subtree, tracked on its own `romeo` branch of the `origin` remote (portfolio-i). To push and pull changes to/from that branch:
 
 ```
-git subtree push --prefix=romeo romeo main
-git subtree pull --prefix=romeo romeo main
+git subtree push --prefix=romeo origin romeo
+git subtree pull --prefix=romeo origin romeo
 ```

@@ -411,9 +411,9 @@ Your implementation is complete when:
 
 ## Git Subtree
 
-This directory is a git subtree. To push and pull changes to/from its remote:
+This directory is a git subtree, tracked on its own `waves` branch of the `origin` remote (portfolio-i). To push and pull changes to/from that branch:
 
 ```
-git subtree push --prefix=waves waves main
-git subtree pull --prefix=waves waves main
+git subtree push --prefix=waves origin waves
+git subtree pull --prefix=waves origin waves
 ```
