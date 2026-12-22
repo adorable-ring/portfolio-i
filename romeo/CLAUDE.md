@@ -71,3 +71,12 @@ All session memory lives in `.claude/memory/` inside this repository. Never writ
 - Not-very-relevant: under 300 chars
 
 The index entry should be a meaningful summary. Full detail belongs in the linked file, not the index.
+
+## Git Subtree
+
+This directory is a git subtree. To push and pull changes to/from its remote:
+
+```
+git subtree push --prefix=romeo romeo main
+git subtree pull --prefix=romeo romeo main
+```
