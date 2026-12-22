@@ -28,3 +28,12 @@ Testing will require pytest and httpx to be install. If using pip, run:<br>
 pip install pytest httpx<br>
 To run the test, run:<br>
 python -m pytest -v
+
+## Git Subtree
+
+This directory is a git subtree. To push and pull changes to/from its remote:
+
+```
+git subtree push --prefix=bath bath main
+git subtree pull --prefix=bath bath main
+```
